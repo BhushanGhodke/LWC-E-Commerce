@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title={productInfo.Name} >
+        <div class="slds-m-around_small">
+            <p>
+                <img src={productInfo.Image__c} width="300" height="200">
+            </p>
+            <p>
+                <strong>Product Id : </strong> {productInfo.Id__c}<br>
+                 <strong>Price : </strong> {productInfo.Price__c} <br> 
+                 <strong>Description : </strong> {productInfo.Description__c}<br>
+            </p>
+            <p>
+                <lightning-button variant="brand" label="Add To Cart"  
+                onclick={handleAddToCart}></lightning-button>
+            </p>
+        </div>
+
+    </lightning-card>
+</template>
